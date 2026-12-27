@@ -34,7 +34,7 @@ button.show{opacity:1;visibility:visible}
 <script>
 const FAR=true;
 const $=s=>document.querySelector(s), cv=$('canvas'), c=cv.getContext('2d'), btn=$('button');
-const ru='Я тебя люблю', L=[ru,'I love you','Je t’aime','Ti amo','Te quiero','Ich liebe dich','Eu te amo','愛してる','我爱你','사랑해',ru,'أحبك','Seni seviyorum','Σ’ αγαπώ','Kocham cię','Я тебе кохаю','Ik hou van je','Jag älskar dig',ru,'Szeretlek','Te iubesc','ฉันรักคุณ','Anh yêu em','მიყვარხარ','Мен сені сүйемін','Мин сине яратам','Я цябе кахаю',ru,'Volim te','Nakupenda','Mahal kita','Ég elska þig','Te amo','دوستت دارم'];
+const ru='идинахуй', L=[ru,'Гнида ебучая','Je t’aime','Ti amo','Te quiero','Ich liebe dich','Eu te amo','愛してる','我爱你','사랑해',ru,'أحبك','Seni seviyorum','Σ’ αγαπώ','Kocham cię','Я тебе кохаю','Ik hou van je','Jag älskar dig',ru,'Szeretlek','Te iubesc','ฉันรักคุณ','Anh yêu em','მიყვარხარ','Мен сені сүйемін','Мин сине яратам','Я цябе кахаю',ru,'Volim te','Nakupenda','Mahal kita','Ég elska þig','Te amo','دوستت دارم'];
 const P=Array.from({length:500},(_,i)=>{const t=i/500*2*Math.PI;return[16*Math.sin(t)**3,13*Math.cos(t)-5*Math.cos(2*t)-2*Math.cos(3*t)-Math.cos(4*t)]});
 let W,H,col,fs,cx,cy,words=[],p=0,t=0,last,end=0,round=0,mouse=false,room=null,lost=false,sent='';
 const pads=[0,1].map(()=>({x:0,y:0,on:false,id:null,g:0})), motes=[];
